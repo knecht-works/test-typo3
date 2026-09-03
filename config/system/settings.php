@@ -39,6 +39,11 @@ return [
             'automaticInstallation' => '1',
             'offlineMode' => '0',
         ],
+        'vite_asset_collector' => [
+            'defaultManifest' => '_assets/vite/.vite/manifest.json',
+            'devServerUri' => 'auto',
+            'useDevServer' => 'auto',
+        ],
     ],
     'FE' => [
         'cacheHash' => [
@@ -102,7 +107,6 @@ return [
             ],
         ],
         'devIPmask' => '',
-        'trustedHostsPattern' => '.*',
         'displayErrors' => 0,
         'encryptionKey' => '581ceeb04f74d53761e4ad4ee32775a16dbbf0f1138aebe0a757d3d25a0a4d47fa525e0ad2512e3f70b37c5d4a8ecbd8',
         'exceptionalErrors' => 4096,
@@ -115,5 +119,6 @@ return [
         'systemMaintainers' => [
             1,
         ],
+        'trustedHostsPattern' => '.*',
     ],
 ];

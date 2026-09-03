@@ -1,25 +1,16 @@
-<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+      xmlns:vite="http://typo3.org/ns/Praetorius/ViteAssetCollector/ViewHelpers"
+      data-namespace-typo3-fluid="true">
 <f:comment>
     Demo page for the Knecht e2e fixture, built with the Knecht Styleguide Kit.
-    {host}, {now} and {env} are provided by EnvironmentProcessor.
+    {host}, {now} and {env} are provided by EnvironmentProcessor. The document
+    scaffolding (head, kit assets, favicons) comes from the PAGE object in
+    Configuration/Sets/Site/setup.typoscript; the Vite bundle is registered
+    here and rendered into the head by the AssetCollector.
 </f:comment>
-<f:format.raw><!DOCTYPE html></f:format.raw>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TYPO3 Test | Knecht</title>
-  <link rel="stylesheet" href="https://knecht.works/styleguide/kit.css">
-  <script src="https://knecht.works/styleguide/kit.js" defer></script>
-  <link rel="icon" type="image/png" href="https://knecht.works/styleguide/favicon/favicon-96x96.png" sizes="96x96" />
-  <link rel="icon" type="image/svg+xml" href="https://knecht.works/styleguide/favicon/favicon.svg" />
-  <link rel="shortcut icon" href="https://knecht.works/styleguide/favicon/favicon.ico" />
-  <link rel="apple-touch-icon" sizes="180x180" href="https://knecht.works/styleguide/favicon/apple-touch-icon.png" />
-  <meta name="apple-mobile-web-app-title" content="Knecht" />
-  <link rel="manifest" href="https://knecht.works/styleguide/favicon/site.webmanifest" />
-  <meta name="robots" content="noindex,follow" />
-</head>
-<body class="kit-body kit-light">
+<vite:asset entry="EXT:knecht_site/Resources/Private/Frontend/app.css" />
+<vite:asset entry="EXT:knecht_site/Resources/Private/Frontend/app.js" />
+
   <main class="kit-container kit-stack">
 
     <span class="kit-badge kit-mb-4">typo3-test-e2e</span>
@@ -45,6 +36,10 @@
           <dd>{value}</dd>
         </div>
         </f:for>
+        <div class="kit-dl-row">
+          <dt>Vite bundle</dt>
+          <dd data-vite-status="pending">not loaded</dd>
+        </div>
       </dl>
     </section>
 
@@ -53,6 +48,4 @@
     </p>
 
   </main>
-</body>
-</html>
 </html>

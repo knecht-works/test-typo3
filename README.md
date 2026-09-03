@@ -14,7 +14,7 @@
 
 </div>
 
-A [DDEV](https://ddev.com)-based TYPO3 13 LTS project used as an end-to-end test fixture for [Knecht](https://knecht.works). It's a Composer-mode install with a tiny site package (`packages/knecht_site`) that renders a single root page via a Fluid template built with the Knecht Styleguide Kit, so Knecht can boot the environment, hit the front end and the backend, and assert against real CMS output (host, PHP and TYPO3 version, scheme, server time).
+A [DDEV](https://ddev.com)-based TYPO3 13 LTS project used as an end-to-end test fixture for [Knecht](https://knecht.works). It's a Composer-mode install with a tiny site package (`packages/knecht_site`) that renders a single root page via a Fluid template built with the Knecht Styleguide Kit, so Knecht can boot the environment, hit the front end and the backend, and assert against real CMS output (host, PHP and TYPO3 version, scheme, server time). Front-end assets (`packages/knecht_site/Resources/Private/Frontend/`) are bundled with [Vite](https://vitejs.dev) via [vite-asset-collector](https://github.com/s2b/vite-asset-collector): the "Vite bundle" row on the page flips from "not loaded" to "loaded" once the built script runs.
 
 ## Setup
 
@@ -24,6 +24,8 @@ Requires [DDEV](https://ddev.readthedocs.io/en/stable/users/install/ddev-install
 ddev start                              # boot the containers
 ddev composer install                   # install PHP dependencies and generate public/
 ddev import-db --file=seed/db.sql.gz    # load the demo database (root page + admin user)
+ddev npm install
+ddev npm run build                      # build the site package assets into public/_assets/vite, or `ddev npm run dev`
 ddev launch                             # open the site in your browser
 ```
 

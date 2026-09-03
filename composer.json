@@ -15,6 +15,7 @@
     },
     "require": {
         "knecht-works/knecht-site": "@dev",
+        "praetorius/vite-asset-collector": "^1.18",
         "typo3/cms-backend": "^13.4",
         "typo3/cms-belog": "^13.4",
         "typo3/cms-beuser": "^13.4",
