@@ -9,7 +9,6 @@ page {
 
   meta.viewport = width=device-width, initial-scale=1
   meta.robots = noindex,follow
-  meta.apple-mobile-web-app-title = Knecht
 
   includeCSS.kit = https://knecht.works/styleguide/kit.css
   includeCSS.kit.external = 1
@@ -17,15 +16,10 @@ page {
   includeJSFooter.kit.external = 1
   includeJSFooter.kit.defer = 1
 
+  shortcutIcon = EXT:knecht_site/Resources/Public/favicon.svg
+
   headerData.10 = TEXT
-  headerData.10.value (
-    <title>TYPO3 Test | Knecht</title>
-    <link rel="icon" type="image/png" href="https://knecht.works/styleguide/favicon/favicon-96x96.png" sizes="96x96" />
-    <link rel="icon" type="image/svg+xml" href="https://knecht.works/styleguide/favicon/favicon.svg" />
-    <link rel="shortcut icon" href="https://knecht.works/styleguide/favicon/favicon.ico" />
-    <link rel="apple-touch-icon" sizes="180x180" href="https://knecht.works/styleguide/favicon/apple-touch-icon.png" />
-    <link rel="manifest" href="https://knecht.works/styleguide/favicon/site.webmanifest" />
-  )
+  headerData.10.value = <title>TYPO3 Test | Knecht</title>
 
   # COA_INT keeps the page cacheable while the environment block (server time,
   # host, ...) is rendered live on every request.
