@@ -1,0 +1,8 @@
+.DS_Store
+.idea
+/node_modules
+/var/*
+!/var/labels
+/vendor
+/public/*
+!/public/.htaccess

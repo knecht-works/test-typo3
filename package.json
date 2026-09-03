@@ -1,0 +1,7 @@
+{
+    "name": "test-typo3",
+    "private": true,
+    "scripts": {
+        "build": "echo build ok"
+    }
+}

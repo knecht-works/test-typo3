@@ -1,0 +1,21 @@
+{
+    "name": "knecht-works/knecht-site",
+    "description": "Site package for the Knecht TYPO3 e2e fixture: one Fluid page template built with the Knecht Styleguide Kit.",
+    "type": "typo3-cms-extension",
+    "license": "MIT",
+    "require": {
+        "typo3/cms-core": "^13.4",
+        "typo3/cms-fluid": "^13.4",
+        "typo3/cms-frontend": "^13.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "KnechtWorks\\KnechtSite\\": "Classes/"
+        }
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "knecht_site"
+        }
+    }
+}

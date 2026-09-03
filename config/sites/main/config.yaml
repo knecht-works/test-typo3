@@ -1,0 +1,18 @@
+# Relative base so the site matches whatever host it is served from
+# (test-typo3.ddev.site locally, or the preview host Knecht boots it on).
+base: /
+dependencies:
+  - knecht-works/site
+errorHandling: {  }
+languages:
+  -
+    title: English
+    enabled: true
+    languageId: 0
+    base: /
+    locale: en_US.UTF-8
+    navigationTitle: English
+    flag: us
+rootPageId: 1
+routes: {  }
+websiteTitle: test-typo3
