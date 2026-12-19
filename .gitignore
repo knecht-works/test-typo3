@@ -3,6 +3,7 @@
 /node_modules
 /var/*
 !/var/labels
+!/var/lock
 /vendor
 /public/*
 !/public/.htaccess
